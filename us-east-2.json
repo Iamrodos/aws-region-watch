@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2026-12-18T22:59:10.072102",
+  "_last_updated": "2026-12-19T22:28:01.331994",
   "_schema_version": 1,
   "api": {
     "ACM PCA+CreateCertificateAuthority": "isAvailableIn",
@@ -1983,6 +1983,7 @@
     "Bedrock+PutProjectDataRetentionStorage": "isAvailableIn",
     "Bedrock+PutResourcePolicy": "isAvailableIn",
     "Bedrock+PutTrustedAccessProgramAccountEnrollment": "isAvailableIn",
+    "Bedrock+PutTrustedAccessProgramProjectEnrollment": "isAvailableIn",
     "Bedrock+PutUseCaseForModelAccess": "isAvailableIn",
     "Bedrock+RegisterMarketplaceModelEndpoint": "isAvailableIn",
     "Bedrock+StartAutomatedReasoningPolicyBuildWorkflow": "isAvailableIn",
@@ -7327,6 +7328,7 @@
     "HealthLake+UpdateProfileWithAgent": "isAvailableIn",
     "IAM Toolbox+GetRequestAuthorizationDetails": "isAvailableIn",
     "IAM Toolbox+GetRequestAuthorizationPolicy": "isAvailableIn",
+    "IAM Toolbox+TestRequestAuthorizationPolicies": "isAvailableIn",
     "IAM+AcceptDelegationRequest": "isAvailableIn",
     "IAM+AcquireRole": "isAvailableIn",
     "IAM+AddClientIDToOpenIDConnectProvider": "isAvailableIn",
