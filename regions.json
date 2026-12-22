@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2026-03-21T19:38:23.178027",
+  "_last_updated": "2026-12-22T23:55:01.269248",
   "_schema_version": 1,
   "region": {
     "af-south-1": "Africa (Cape Town)",
@@ -33,6 +33,7 @@
     "me-south-1": "Middle East (Bahrain)",
     "mx-central-1": "Mexico (Central)",
     "sa-east-1": "South America (Sao Paulo)",
+    "sa-west-1": "South America (Chile)",
     "us-east-1": "US East (N. Virginia)",
     "us-east-2": "US East (Ohio)",
     "us-gov-east-1": "AWS GovCloud (US-East)",
