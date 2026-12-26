@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2026-12-25T23:30:12.571934",
+  "_last_updated": "2026-12-26T22:56:41.834084",
   "_schema_version": 1,
   "api": {
     "ACM PCA+CreateCertificateAuthority": "isAvailableIn",
@@ -379,6 +379,7 @@
     "Agent Registry Control+UpdateRegistry": "isAvailableIn",
     "Agent Registry Control+UpdateRegistryRecord": "isAvailableIn",
     "Agent Registry Control+UpdateRegistryRecordStatus": "isAvailableIn",
+    "Agent Registry Control+ValidatePublisher": "isAvailableIn",
     "Agent Registry+BatchGetDiscoverableRegistryRecord": "isAvailableIn",
     "Agent Registry+ListDiscoverableRegistryRecords": "isAvailableIn",
     "Agent Registry+SearchDiscoverableRegistryRecords": "isAvailableIn",
@@ -15089,6 +15090,7 @@
     "SecurityHub+CreateInsight": "isAvailableIn",
     "SecurityHub+CreateMembers": "isAvailableIn",
     "SecurityHub+CreateProviderDeployment": "isAvailableIn",
+    "SecurityHub+CreateProviderTenant": "isAvailableIn",
     "SecurityHub+CreateTicketV2": "isAvailableIn",
     "SecurityHub+DeclineInvitations": "isAvailableIn",
     "SecurityHub+DeleteActionTarget": "isAvailableIn",
