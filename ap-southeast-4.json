@@ -1,5 +1,5 @@
 {
-  "_last_updated": "2027-01-01T00:52:21.926971",
+  "_last_updated": "2027-01-02T00:53:03.967266",
   "_schema_version": 1,
   "api": {
     "ACM PCA+CreateCertificateAuthority": "isAvailableIn",
@@ -977,6 +977,7 @@
     "Batch+UpdateSchedulingPolicy": "isAvailableIn",
     "Batch+UpdateServiceEnvironment": "isAvailableIn",
     "Batch+UpdateServiceJob": "isAvailableIn",
+    "Bedrock Agent Runtime+InvokeAgent": "isAvailableIn",
     "Bedrock Agent Runtime+ListTagsForResource": "isAvailableIn",
     "Bedrock Agent Runtime+TagResource": "isAvailableIn",
     "Bedrock Agent Runtime+UntagResource": "isAvailableIn",
@@ -1018,6 +1019,8 @@
     "Bedrock Agent+TagResource": "isNotAvailableIn",
     "Bedrock Agent+UntagResource": "isNotAvailableIn",
     "Bedrock Agent+UpdateAgent": "isNotAvailableIn",
+    "Bedrock Agent+UpdateAgentActionGroup": "isNotAvailableIn",
+    "Bedrock Agent+UpdateAgentAlias": "isNotAvailableIn",
     "Bedrock Agent+UpdateDataSource": "isNotAvailableIn",
     "Bedrock Agent+UpdateKnowledgeBase": "isNotAvailableIn",
     "Bedrock AgentCore Control+CreateApiKeyCredentialProvider": "isAvailableIn",
@@ -9436,6 +9439,7 @@
     "Storage Gateway+UpdateNFSFileShare": "isAvailableIn",
     "Storage Gateway+UpdateSMBFileShare": "isAvailableIn",
     "Storage Gateway+UpdateSMBFileShareVisibility": "isAvailableIn",
+    "Storage Gateway+UpdateSMBLdapsSettings": "isAvailableIn",
     "Storage Gateway+UpdateSMBLocalGroups": "isAvailableIn",
     "Storage Gateway+UpdateSMBSecurityStrategy": "isAvailableIn",
     "Storage Gateway+UpdateSnapshotSchedule": "isAvailableIn",
